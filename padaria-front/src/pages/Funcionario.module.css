@@ -1,0 +1,317 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  /* padding-top: 180px; */
+  
+}
+.topBar {
+  /* position: fixed;    */
+  width: 100%;      
+  background-color: #fff;
+  padding: 10px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;        
+}
+
+
+
+.btnNovo {
+  background: #16a34a;
+  color: #fff;
+  width: max-content;
+  padding: 5px 15px;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btnNovo:hover {
+  background: #15803d;
+}
+
+/* Container da lista */
+.listaContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* Card */
+.cardFuncionario {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 18px 24px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.06);
+  transition: 0.2s ease;
+}
+
+/* Informações */
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #444;
+}
+
+.info span strong {
+  color: #111;
+}
+
+/* Botão Editar */
+.btnEditar {
+  background: #3b82f6;
+  color: white;
+  border-radius: 8px;
+  padding: 8px 14px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btnEditar:hover {
+  background: #2563eb;
+}
+
+/* Botão Deletar */
+.btnDeletar {
+  background: #ef4444;
+  color: white;
+  border-radius: 8px;
+  padding: 8px 14px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btnDeletar:hover {
+  background: #dc2626;
+}
+
+/* Mensagem de lista vazia */
+.emptyMessage {
+  display: block;
+  margin-top: 20px;
+  text-align: center;
+  color: #6b7280;
+  font-size: 16px;
+}
+
+/* Modal wrapper (centralizado e com background escuro) */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+/* Conteúdo do modal */
+.modalContent {
+  background: #fff;
+  padding: 30px 25px;
+  border-radius: 16px;
+  max-width: 500px;
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Títulos */
+.modalContent h1,
+.modalContent h2 {
+  margin: 0;
+  font-size: 22px;
+  color: #111;
+  text-align: center;
+}
+
+/* Formulários dentro do modal */
+.modalContent form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Selects e Inputs */
+.modalContent select,
+.modalContent input {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.modalContent select:focus,
+.modalContent input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 6px rgba(59, 130, 246, 0.3);
+}
+
+/* Botões dentro do modal */
+.modalButtons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.modalButtons button {
+  padding: 8px 16px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.modalButtons .confirmar {
+  background: #16a34a;
+  color: #fff;
+}
+
+.modalButtons .confirmar:hover {
+  background: #15803d;
+  transform: translateY(-2px);
+}
+
+.modalButtons .cancelar {
+  background: #ef4444;
+  color: #fff;
+}
+
+.modalButtons .cancelar:hover {
+  background: #dc2626;
+  transform: translateY(-2px);
+}
+
+/* Mensagem de erro/sucesso */
+.modalMessage {
+  text-align: center;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+.modalMessage.sucesso {
+  color: #16a34a;
+}
+
+.modalMessage.erro {
+  color: #ef4444;
+}
+
+/* editar */
+
+.modal_content_edith {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem; /* espaçamento entre campos */
+  padding: 1rem 0;
+  width: 50%; /* você pode ajustar */
+  height: 70%;
+}
+
+.modalForm {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+}
+/* Inputs do formulário */
+.modalInput {
+  width: 100%;
+  height: 2rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Focus nos inputs */
+.modalInput:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+/* Selects do formulário */
+.modalSelect {
+  width: 90%;
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.modalSelect:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+/* Botões do formulário */
+.modalForm button {
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  border: none;
+  transition: all 0.2s ease;
+  margin-top: 0.5rem;
+}
+
+.containerButtonEditar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 3vw;
+  width: 100%;
+}
+/* Botão confirmar */
+.buttonEditarConfirmar {
+  background-color: #3498db;
+  color: #fff;
+}
+
+.buttonEditarConfirmar:hover {
+  background-color: #2980b9;
+}
+
+/* Botão cancelar */
+.buttonEditarCancelar {
+  background: #ef4444;
+  color: #fff;
+}
+
+.buttonEditarCancelarr:hover {
+  background: #dc2626;
+  transform: translateY(-2px);
+}

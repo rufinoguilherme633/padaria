@@ -1,0 +1,99 @@
+  .navbar {
+    width: 20%;
+    height: 100vh;
+    background: #ffffff;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-right: none;
+    box-shadow: 3px 0 8px rgba(0, 0, 0, 0.05);
+
+  }
+
+  .menu_item {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .menu_item {
+    margin-bottom: 15px;
+  }
+
+  .menu_link {
+    text-decoration: none;
+    font-size: 18px;
+    color: #444;
+    padding: 10px 12px;
+    border-radius: 8px;
+    display: block;
+    transition: 0.2s;
+  }
+
+  .menu_link:hover {
+    background: #f5f5f5;
+    color: #000;
+  }
+
+
+
+
+  .modalForm{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 30%;
+    height: 20%;
+    background-color: #2980b9;
+  }
+
+  .containerButtonSair button {
+    padding: 0.6rem 1.2rem;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+   
+    border: none;
+    transition: all 0.2s ease;
+    margin-top: 0.5rem;
+  }
+
+  /* Botão Confirmar */
+    .containerButtonSair .buttonConfirmar {
+    background-color: #3498db;
+     color: #fff;
+
+  }
+
+  .buttonConfirmar:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+  }
+
+  /* Botão Cancelar */
+    .containerButtonSair .buttonCancelar {
+    background-color: #ef4444;
+    color: #fff;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.2s ease, transform 0.1s ease;
+  }
+
+  .buttonCancelar:hover {
+    background-color: #dc2626;
+    transform: translateY(-2px);
+  }
+
+  /* Container para os botões do modal */
+  .containerButtonSair {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 1rem;
+    gap: 10px;
+  }

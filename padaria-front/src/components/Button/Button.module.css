@@ -1,0 +1,8 @@
+.defaultButton {
+  all: unset;  /* 🔥 isso zera TUDO (bordas, fundo, padding, outline etc.) */
+  box-sizing: border-box;
+
+  cursor: pointer;
+  display: inline-block;
+
+}
